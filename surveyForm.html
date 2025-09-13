@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Survey Form</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f2f2f2;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+      }
+
+      form {
+        background-color: #fff;
+        padding: 20px;
+        width: 350px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+      }
+
+      h1 {
+        text-align: center;
+        color: #333;
+        margin-top: 0;
+      }
+
+      label {
+        display: block;
+        margin-top: 10px;
+        font-weight: bold;
+        font-size: 14px;
+      }
+
+      input[type="text"],
+      input[type="email"],
+      select,
+      textarea {
+        width: 100%;
+        padding: 8px;
+        margin-top: 5px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        box-sizing: border-box;
+      }
+
+      input[type="radio"],
+      input[type="checkbox"] {
+        margin-right: 5px;
+      }
+
+      textarea {
+        resize: vertical;
+        min-height: 60px;
+      }
+    </style>
+  </head>
+  <body>
+    <form action="#">
+      <h1>Samsung Galaxy Tab Survey</h1>
+
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required />
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required />
+
+      <label>How would you rate our product?</label>
+      <input
+        type="radio"
+        id="excellent"
+        name="rating"
+        value="Excellent"
+        required
+      />
+      <label for="excellent" style="font-weight: normal">Excellent</label>
+      <input type="radio" id="good" name="rating" value="Good" />
+      <label for="good" style="font-weight: normal">Good</label>
+      <input type="radio" id="average" name="rating" value="Average" />
+      <label for="average" style="font-weight: normal">Average</label>
+      <input type="radio" id="poor" name="rating" value="Poor" />
+      <label for="poor" style="font-weight: normal">Poor</label>
+
+      <label>Which features do you like? (Select all that apply)</label>
+      <input type="checkbox" id="design" name="features" value="Design" />
+      <label for="design" style="font-weight: normal">Design</label><br />
+      <input type="checkbox" id="usability" name="features" value="Usability" />
+      <label for="usability" style="font-weight: normal">Usability</label><br />
+      <input type="checkbox" id="price" name="features" value="Price" />
+      <label for="price" style="font-weight: normal">Price</label><br />
+      <input
+        type="checkbox"
+        id="support"
+        name="features"
+        value="Customer Support"
+      />
+      <label for="support" style="font-weight: normal">Customer Support</label>
+
+      <label for="comments">Additional Comments</label>
+      <textarea
+        id="comments"
+        name="comments"
+        placeholder="Write your suggestions here..."
+      ></textarea>
+
+      <input type="submit" value="Submit Survey" />
+    </form>
+  </body>
+</html>

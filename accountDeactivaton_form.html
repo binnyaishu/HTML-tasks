@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Account Deactivation Form</title>
+    <style>
+      body {
+        background-color: rgb(222, 237, 242);
+        font-family: Arial, sans-serif;
+      }
+      h1 {
+        color: darkblue;
+        text-align: center;
+      }
+      form {
+        background-color: white;
+        padding: 15px;
+        width: 350px;
+        margin: auto;
+        border: 1px solid black;
+      }
+      label {
+        /* display: block; */
+        margin-top: 10px;
+      }
+      input,
+      select,
+      textarea {
+        width: 95%;
+        padding: 5px;
+        margin-top: 5px;
+      }
+      .btn {
+        background-color: lightblue;
+        color: darkblue;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Account Deactivation Form</h1>
+
+    <form action="/action">
+      <label for="username">Your Username:</label>
+      <input type="text" id="username" name="username" required />
+      <br />
+
+      <label for="email">Registered Email:</label>
+      <input type="email" id="email" name="email" required />
+      <br />
+
+      <label for="reason">Reason for Deactivation:</label>
+      <select id="reason" name="reason" required>
+        <option value="">--Select--</option>
+        <option>Privacy Concerns</option>
+        <option>Too Much Time Spent</option>
+        <option>Using Another Platform</option>
+        <option>Temporary Break</option>
+        <option>Other</option>
+      </select>
+
+      <label for="feedback">Additional Feedback (optional):</label>
+      <textarea id="feedback" name="feedback" rows="4"></textarea>
+
+      <label for="password">Confirm Password:</label>
+      <input type="password" id="password" name="password" required />
+
+      <br /><br />
+      <input class="btn" type="submit" value="Deactivate" />
+      <input class="btn" type="reset" value="Cancel" />
+    </form>
+  </body>
+</html>

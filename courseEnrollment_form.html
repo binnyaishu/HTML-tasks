@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Course Enrollment</title>
+    <style>
+      form {
+        background-color:azure;
+        padding: 25px;
+        border: 1px solid black;
+        height: 500px;
+        width: 300px;
+        margin: auto;
+      }
+
+      h1 {
+        color: purple;
+        background-color: lightskyblue;
+        text-align: center;
+      }
+
+      label{
+        display:block;
+        margin-top:10px;
+        font-weight:500;
+      }
+
+      
+    </style>
+  </head>
+  <body>
+    <h1>Course Enrollment Form</h1>
+
+    <form action="/action">
+      <label for="name">Student Name:</label>
+      <input type="text" id="name" name="name" required />
+
+      <label for="roll">Roll Number:</label>
+      <input type="number" id="roll" name="roll" required />
+
+      <label for="email">E-mail ID:</label>
+      <input type="email" id="email" name="email" required />
+
+      <label for="course">Course Selection</label>
+
+      <label><input type="checkbox" name="course" />Mathematics</label>
+      <label><input type="checkbox" name="course" />Social</label>
+      <label><input type="checkbox" name="course" />Biology</label>
+      <label><input type="checkbox" name="course" />History</label>
+      <label><input type="checkbox" name="course" />English</label>
+      <label><input type="checkbox" name="course" />Civics</label>
+
+
+      <label>Mode of Study</label>
+      <label><input type="radio" name="rad" value="Offline"/>Offline</label>
+      <label><input type="radio" name="rad" value="Online" /> Online</label>
+      <label><input type="radio" name="rad" value="Hybrid" /> Hybrid </label>
+
+      <br>
+      <input type="submit" >
+      <input type="reset" value="Clear all" >
+    </form>
+  </body>
+</html>

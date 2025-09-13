@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movie Review Form</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: lightgray;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        margin: 0;
+      }
+
+      form {
+        background-color: white;
+        padding: 20px;
+        width: 350px;
+        border: 1px solid gray;
+        border-radius: 8px;
+      }
+
+      h1 {
+        text-align: center;
+        color: navy;
+        margin-bottom: 15px;
+      }
+
+      label {
+        display: block;
+        margin-top: 10px;
+        font-weight: bold;
+        font-size: 14px;
+        color: black;
+      }
+
+      .text-input,
+      .textarea-input,
+      .select-input {
+        width: 100%;
+        padding: 8px;
+        margin-top: 5px;
+        border: 1px solid gray;
+        border-radius: 4px;
+        box-sizing: border-box;
+      }
+
+      .textarea-input {
+        resize: vertical;
+      }
+
+      .radio-group {
+        margin-top: 5px;
+        display: block;
+        color: black;
+      }
+
+      .btn {
+        width: 48%;
+        padding: 8px;
+        border: none;
+        border-radius: 4px;
+      }
+
+      .submit-btn {
+        background-color: green;
+        color: white;
+      }
+
+      .reset-btn {
+        background-color: silver;
+        color: black;
+      }
+
+      .btn {
+        color: white;
+        background-color: darkblue;
+      }
+    </style>
+  </head>
+  <body>
+    <form action="#">
+      <h1>Movie Review</h1>
+
+      <label for="movie">Movie Name:</label>
+      <input
+        class="text-input"
+        type="text"
+        id="movie"
+        name="movie"
+        placeholder="Enter movie name"
+        required
+      />
+
+      <label for="opinion">Your Opinion:</label>
+      <textarea
+        class="textarea-input"
+        id="opinion"
+        name="opinion"
+        rows="4"
+        placeholder="Write your thoughts..."
+        required
+      ></textarea>
+
+      <label>Rating:</label>
+      <div class="radio-group">
+        <label><input type="radio" name="rating" value="1" /> 1</label>
+        <label><input type="radio" name="rating" value="2" /> 2</label>
+        <label><input type="radio" name="rating" value="3" /> 3</label>
+        <label><input type="radio" name="rating" value="4" /> 4</label>
+        <label><input type="radio" name="rating" value="5" /> 5</label>
+      </div>
+
+      <label for="genre">Genre:</label>
+      <select class="select-input" id="genre" name="genre">
+        <option value="Action">Action</option>
+        <option value="Comedy">Comedy</option>
+        <option value="Drama">Drama</option>
+        <option value="Thriller">Thriller</option>
+        <option value="Other">Other</option>
+      </select>
+
+      <label>Would you recommend this movie?</label>
+      <div class="radio-group">
+        <label><input type="radio" name="recommend" value="Yes" /> Yes</label>
+        <label><input type="radio" name="recommend" value="No" /> No</label>
+      </div>
+
+      <div class="btn-container">
+        <input class="btn" type="submit" value="Submit Review" />
+        <input class="btn" type="reset" value="Reset" />
+      </div>
+    </form>
+  </body>
+</html>
